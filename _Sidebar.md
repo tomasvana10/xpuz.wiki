@@ -1,6 +1,6 @@
 ## crossword_puzzle
-- [**Home**](https://github.com/crossword_puzzle/wiki)
-- [**FAQ**](https://github.com/crossword_puzzle/wiki/FAQ)
+- [**Home**](https://github.com/tomasvana10/crossword_puzzle/wiki)
+- [**FAQ**](https://github.com/tomasvana10/crossword_puzzle/wiki/FAQ)
 - [**How crossword_puzzle works**](https://github.com/tomasvana10/crossword_puzzle/wiki/How-crossword_puzzle-works)
 
 ---
