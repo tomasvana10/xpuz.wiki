@@ -12,3 +12,4 @@
 
 ### Support
 - [**Troubleshooting**](https://github.com/tomasvana10/crossword_puzzle/wiki/Troubleshooting)
+<br>
