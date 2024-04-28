@@ -6,9 +6,9 @@
 
 ---
 
-### Setup
+### Setup and Usage
 - [**Installation**](https://github.com/tomasvana10/crossword_puzzle/wiki/Installation)
-
+- [**Usage guide**](https://github.com/tomasvana10/crossword_puzzle/wiki/Usage guide)
 ---
 
 ### Support
