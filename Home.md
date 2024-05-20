@@ -1,43 +1,56 @@
-<img src="https://github.com/tomasvana10/crossword_puzzle/assets/124552709/98f5fa62-6510-4801-bfe2-7f522a4e93dd">
+<div align=center>
 
-# Welcome to the crossword_puzzle wiki!
+  ![crossword_puzzle logo](https://github.com/tomasvana10/crossword_puzzle/assets/124552709/98f5fa62-6510-4801-bfe2-7f522a4e93dd)
+
+  # Welcome to the crossword_puzzle wiki!
+
+</div>
 
 ## What is crossword_puzzle?
+
 crossword_puzzle is a `CustomTkinter`/`Flask` based GUI application that allows you to learn various topics ranging from Science to Geography through the enjoyable experience of filling out a crossword. It has been built with the end-user experience in mind and features various inclusivity features that are discussed later in this thread.
 
 ## Why crossword_puzzle?
+
 There are several features of crossword_puzzle that makes it an ideal software for learning:
-1. It provides a seamless experience that is delivered through a `CustomTkinter` GUI and a `Flask` web app
-2. It supports over 95 languages
-3. It covers a wide range of academic topics
-4. It supports both light and dark mode
-5. It prioritises ergonomics above all else
+
+1. It covers a wide range of academic topics
+2. It prioritises ergonomics above all else
+3. It implements various inclusivity features, such as:
+
+    - The ability to choose from over 95 languages
+    - Tab and zooming support for the web application 
+    - Light and dark mode 
+    - Scaling
+    - Cross-platform compatibility
+    - Extensive browser support
+    - Crossword difficulties
 
 ## Crossword categories
-crossword_puzzle comes with 4 main categories by default, each with their own topics: 
-- Computer Science
+crossword_puzzle comes with 4 main categories by default, each with their own topics (which can come in multiple difficulties): 
+- **Computer Science**
+
     - Booleans
     - Hardware
     - Programming
     - Python
     - Cybersecurity
     - AI
-- Geography
+- **Geography**
+
     - Capitals
     - Countries by Landmarks
     - US State Capitals
-- Math
+- **Math**
+
     - Geometry
     - Probability
     - Trigonometry
     - Calculus
     - Combinatorics
-- Science
+- **Science**
+
     - General Science
     - Physics
     - Biology
     - Chemistry
-
-The topics in the aforementioned categories often have multiple versions with varying difficulties.
-
-
