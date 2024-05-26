@@ -2,19 +2,21 @@
 
   - Necessary compatibility updates and bug fixes will be made to ensure `crossword_puzzle` can be used for the years to come. I am also willing to add feature requests posted in `Discussions` or `Issues`.
 
-
 - **How long did it take to make `crossword_puzzle`?**
 
-  Around 200-250 hours from January to May.
+  - Around 200-250 hours from January to May.
 
+- **Does `crossword_puzzle` work with languages that use right-to-left scripts such as Arabic?**
+  
+  - Unfortunately, support for right-to-left scripts has not been implemented and probably never will be.
 
 - **What was the hardest part of making `crossword_puzzle`?**
 
-  The crossword generator. I had many failed attempts before making this repository.
+  - The crossword generator. I had many failed attempts before making this repository.
 
 - **How can I install `crossword_puzzle`?**
 
-  Refer to the installation instructions in the README **[here](https://github.com/tomasvana10/crossword_puzzle?tab=readme-ov-file#installation)** or in the wiki **[here](https://github.com/tomasvana10/crossword_puzzle/wiki/Installation)**
+  - Refer to the installation instructions in the README **[here](https://github.com/tomasvana10/crossword_puzzle?tab=readme-ov-file#installation)** or in the wiki **[here](https://github.com/tomasvana10/crossword_puzzle/wiki/Installation)**
 
 - **Can I add my own crosswords?**
  
