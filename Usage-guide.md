@@ -20,7 +20,7 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 4. Load the crossword by pressing `Load crossword`.
 5. Open the crossword in your browser by pressing `Open web app`. This may take a bit if your browser isn't open already. If you have issues, visit **[Troubleshooting](https://github.com/tomasvana10/crossword_puzzle/wiki/troubleshooting)**.
 
-### Crossword Game
+## Crossword Game
 - **Controls**
 
 | Key/Keybind/Action | What it does |
