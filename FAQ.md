@@ -14,6 +14,13 @@
 
   - The crossword generator. I had many failed attempts before making this repository.
 
+- **I read the installation instructions, but where do I actually type these commands?**
+
+  - In your operating system's terminal:
+
+    - For Windows/MacOS, open your Start Menu with the Windows key or Spotlight and search for `Terminal`.
+    - For Linux, open your Start Menu and try searching for `Terminal`. It might also be called `Konsole`.
+
 - **How can I install `crossword_puzzle`?**
 
   - Refer to the installation instructions in the README **[here](https://github.com/tomasvana10/crossword_puzzle?tab=readme-ov-file#installation)** or in the wiki **[here](https://github.com/tomasvana10/crossword_puzzle/wiki/Installation)**
