@@ -8,11 +8,11 @@
 
 ## What is crossword_puzzle?
 
-crossword_puzzle is a `CustomTkinter`/`Flask` based GUI application that allows you to learn various topics ranging from Science to Geography through the enjoyable experience of filling out a crossword. It has been built with the end-user experience in mind and features various inclusivity features that are discussed later in this thread.
+`crossword_puzzle` is a `CustomTkinter`/`Flask` based GUI application that allows you to learn various topics ranging from Science to Geography through the enjoyable experience of filling out a crossword. It has been built with the end-user experience in mind and features various inclusivity features that are discussed later in this thread.
 
 ## Why crossword_puzzle?
 
-There are several features of crossword_puzzle that makes it an ideal software for learning:
+There are several features of `crossword_puzzle` that makes it an ideal software for learning:
 
 1. It covers a wide range of academic topics
 2. It prioritises ergonomics above all else
@@ -27,7 +27,7 @@ There are several features of crossword_puzzle that makes it an ideal software f
     - Crossword difficulties
 
 ## Crossword categories
-crossword_puzzle comes with 4 main categories by default, each with their own topics (which can come in multiple difficulties): 
+`crossword_puzzle` comes with 4 main categories by default, each with their own topics (which can come in multiple difficulties): 
 - **Computer Science**
 
     - Booleans
