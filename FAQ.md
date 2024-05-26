@@ -19,5 +19,21 @@
 - **Can I add my own crosswords?**
  
   You can do it manually by following these steps:
-  - Find where your package is installed in your operating systems. Try running `pip install crossword_puzzle --force-reinstall` to see where pip installs it.
+  - Find where your package is installed in your operating systems. Try running `pip install crossword_puzzle --force-reinstall` to see where `pip` installs it.
+  - Open the `base_cwords` directory.
+  - Make a new folder in this directory to create a new category (optional).
+  - Open your new category's directory (or an existing one).
+  - Create your crossword in the format `crossword_name-difficulty` (where difficulty is either `easy`, `medium`, `hard` or `extreme`.
+  - Copy the path to your new crossword's directory and open it in your favourite text editor. For example, with VSCode, you would run `code <path>`.
+  - Create `definitions.json` in your crossword's directory
+  - Begin defining this crossword's definitions. **There must be at least 3 entries!**
+
+  ```json
+  { 
+    "paris": "The capital of France",
+    "brussels": "The capital of Belgium",
+    "amsterdam": "The capital of the The Netherlands"
+  }
+  ```
   
+  - Relaunch/open the GUI with `crossword-ctk` and your new crosswords will be visible! If you do not follow this process exactly, there might be unexpected results.
