@@ -1,19 +1,23 @@
 > [!IMPORTANT]
 > Installing `crossword_puzzle` requires Python and pip.
 > If you have Python installed without pip, click **[here](https://pip.pypa.io/en/stable/installation/)** to install it.<br><br>
-> If you do not have Python installed, download the installer **[here](https://www.python.org/downloads/)**, then refer to the previous link on how to install pip.
+> If you do not have Python installed, download the installer **[here](https://www.python.org/downloads/)**, then refer to the previous link on how to install pip.<br><br>
+> If you are on Linux, you may not have Tkinter installed by default. Try running `sudo apt-get install python3-tk` if this is the case.
 
 > [!TIP]
 > If using `python` or `pip` doesn't work, try using `python3` or `pip3`.
 
-- Make a virtual environment and activate it (recommended):
+1. Make a virtual environment and activate it (recommended):
 ```
 pip install virtualenv
 python -m venv venv
 MacOS/Unix: source venv/bin/activate
 Windows: venv\scripts\activate
 ```
-- Install the package in your system directory/virtual environment:
+If you are on Windows and you cannot activate the virtual environment, try running `Set-ExecutionPolicy Unrestricted -Scope Process` and try again.
+<br><br>
+
+2. Install the package in your system directory/virtual environment:
 ```
 pip install -U crossword-puzzle
 ```
@@ -21,11 +25,27 @@ or, install the package in your home directory if you aren't using a virtual env
 ```
 pip install --user -U crossword-puzzle
 ```
-- Initialise the GUI through the entry point:
+<br>
+
+3. Initialise the GUI through the entry point:
 ```
 crossword-ctk
 ```
-- You can deactivate your virtual environment when you are done:
+or, run the package manually through the terminal (requires [**Git**](https://git-scm.com/downloads)):
+```
+git clone https://github.com/tomasvana10/crossword_puzzle.git
+cd crossword_puzzle
+(make a virtual environment if you wish)
+pip install -r requirements.txt
+```
+```py
+python
+>>> import crossword_puzzle as xp
+>>> xp.main()
+```
+<br>
+
+4. You can deactivate your virtual environment when you are done:
 ```
 deactivate
 ```
