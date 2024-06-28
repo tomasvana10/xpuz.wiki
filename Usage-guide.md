@@ -7,9 +7,9 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 
 2. Find your desired option and click on it.
 
-- **Viewing crosswords**
+- **Viewing/editing crosswords**
 
-1. Click `Browser`
+1. Click `Browser` or `Editor`, respectively.
 
 ### Crossword Browser
 - **Play a crossword**
