@@ -9,7 +9,7 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 
 - **Viewing crosswords**
 
-1. Click `View crosswords`
+1. Click `Browser`
 
 ### Crossword Browser
 - **Play a crossword**
@@ -17,8 +17,8 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 1. Click `View` on whichever category you like (e.g. `Geography`)
 2. Select a crossword by clicking on the box next to `Select`. You can scroll using your scroll wheel.
 3. Select a word count. The `Maximum` option is selected by default, but you can select the `Custom` option, click on the dropdown and select however many words you want to see in your crossword.
-4. Load the crossword by pressing `Load crossword`.
-5. Open the crossword in your browser by pressing `Open web app`. This may take a bit if your browser isn't open already. If you have issues, visit **[Troubleshooting](https://github.com/tomasvana10/crossword_puzzle/wiki/troubleshooting)**.
+4. Load the crossword by pressing `Load`.
+5. Once it is loaded, open the crossword in your browser by pressing `Open`. This may take a bit if your browser isn't open already. If you have issues, visit **[Troubleshooting](https://github.com/tomasvana10/crossword_puzzle/wiki/troubleshooting)**.
 
 ## Crossword Game
 - **Controls**
