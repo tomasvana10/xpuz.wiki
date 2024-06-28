@@ -37,6 +37,19 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 
 1. To make/edit a word, simply select a crossword and the right pane for word editing will be enabled. The processes of editing and creating words is identical to the steps explained in the prior lists.
 
+- **Export your crosswords to a single file (`.JSON`)**
+
+1. Ensure you have at least one crossword in your user crosswords.
+2. Press the button with the downwards pointing arrow.
+3. Choose a destination and press save.
+4. Share it around!
+
+- **Import crosswords from `JSON`**
+
+1. Press the button with the upward pointing arrow
+2. Find and select a valid `JSON` file that was exported through `crossword_puzzle`'s editor
+3. All the valid crossword entries will be imported. If there are any crosswords with an identical name and difficulty, they will not be imported and a message box will display the conflicting crosswords in question.
+
 ## Crossword Game
 - **Controls**
 
