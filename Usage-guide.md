@@ -14,11 +14,28 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 ### Crossword Browser
 - **Play a crossword**
 
-1. Click `View` on whichever category you like (e.g. `Geography`)
+1. Click `View` on whichever category you like (e.g. `Geography`).
 2. Select a crossword by clicking on the box next to `Select`. You can scroll using your scroll wheel.
 3. Select a word count. The `Maximum` option is selected by default, but you can select the `Custom` option, click on the dropdown and select however many words you want to see in your crossword.
 4. Load the crossword by pressing `Load`.
 5. Once it is loaded, open the crossword in your browser by pressing `Open`. This may take a bit if your browser isn't open already. If you have issues, visit **[Troubleshooting](https://github.com/tomasvana10/crossword_puzzle/wiki/troubleshooting)**.
+
+### Crossword Editor
+- **Make a new crossword**
+
+1. Press `+` in the bottom right of the first preview panel.
+2. Give your crossword a name, symbol, and change the difficulty if you wish.
+3. Press `Add`
+
+- **Edit a crossword**
+
+1. Select a crossword under `Your crosswords` by pressing the box button next to its name.
+2. Update your crossword's name, symbol or difficulty.
+3. Press `Save`
+
+- **Making/editing a crossword's words**
+
+1. To make/edit a word, simply select a crossword and the right pane for word editing will be enabled. The processes of editing and creating words is identical to the steps explained in the prior lists.
 
 ## Crossword Game
 - **Controls**
