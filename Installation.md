@@ -1,8 +1,8 @@
 > [!IMPORTANT]
 > Installing `crossword_puzzle` requires Python and pip.
 > If you have Python installed without pip, click **[here](https://pip.pypa.io/en/stable/installation/)** to install it.<br><br>
-> If you do not have Python installed, download the installer **[here](https://www.python.org/downloads/)**, then refer to the previous link on how to install pip.<br><br>
-> If you are on Linux, you may not have Tkinter installed by default. Try running `sudo apt-get install python3-tk` if this is the case.
+> If you do not have Python installed, download the installer **[here](https://www.python.org/downloads/)**, or install it with **[pyenv](https://github.com/pyenv/pyenv)** (recommended). Then, refer to the previous link on how to install pip.<br><br>
+> If you are on Linux or MacOS, you may not have Tkinter installed by default. Try running `sudo apt-get install python3-tk` on Linux or `sudo pip install python3-tk` on MacOS if this is the case.
 
 > [!TIP]
 > If using `python` or `pip` doesn't work, try using `python3` or `pip3`.
