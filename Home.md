@@ -14,12 +14,13 @@
 
 There are several features of `crossword_puzzle` that makes it an ideal software for learning:
 
-1. It covers a wide range of academic topics
-2. It prioritises ergonomics above all else
-3. It implements various inclusivity features, such as:
+1. It covers a wide range of academic topics.
+2. It prioritises ergonomics above all else.
+3. It provides the ability to design your own crossword sets, as well as export generated crosswords to a PDF.
+4. It implements various inclusivity features, such as:
 
     - The ability to choose from over 95 languages
-    - Tab and zooming support for the web application 
+    - Tab and zooming support for the interactive web application
     - Light and dark mode 
     - Scaling
     - Cross-platform compatibility
@@ -27,7 +28,7 @@ There are several features of `crossword_puzzle` that makes it an ideal software
     - Crossword difficulties
 
 ## Crossword categories
-`crossword_puzzle` comes with 4 main categories by default, each with their own topics (which can come in multiple difficulties): 
+`crossword_puzzle` comes with 4 main categories by default, each with their own topics (which often have multiple difficulties): 
 - **Computer Science**
 
     - Booleans
