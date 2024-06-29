@@ -4,10 +4,9 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 - **Configuring global settings**
 
 1. Click on the down arrow next to a dropdown
-
 2. Find your desired option and click on it.
 
-- **Viewing/editing crosswords**
+- **View/edit crosswords**
 
 1. Click `Browser` or `Editor`, respectively.
 
@@ -17,21 +16,27 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 1. Click `View` on whichever category you like (e.g. `Geography`).
 2. Select a crossword by clicking on the box next to `Select`. You can scroll using your scroll wheel.
 3. Select a word count. The `Maximum` option is selected by default, but you can select the `Custom` option, click on the dropdown and select however many words you want to see in your crossword.
-4. Load the crossword by pressing `Load`.
-5. Once it is loaded, open the crossword in your browser by pressing `Open`. This may take a bit if your browser isn't open already. If you have issues, visit **[Troubleshooting](https://github.com/tomasvana10/crossword_puzzle/wiki/troubleshooting)**.
+4. Load the crossword by pressing `Create`.
+5. Once it is loaded, open the crossword in your browser by pressing `Play`. This may take a bit if your browser isn't open already. If you have issues, visit **[Troubleshooting](https://github.com/tomasvana10/crossword_puzzle/wiki/troubleshooting)**.
+
+- **Write a crossword to PDF**
+
+1. Follow steps 1 to 4 for **Play a crossword** (above).
+2. Click `Write to PDF`.
+3. Choose a destination.
 
 ### Crossword Editor
 - **Make a new crossword**
 
 1. Press `+` in the bottom right of the first preview panel.
 2. Give your crossword a name, symbol, and change the difficulty if you wish.
-3. Press `Add`
+3. Press `Add`.
 
 - **Edit a crossword**
 
 1. Select a crossword under `Your crosswords` by pressing the box button next to its name.
 2. Update your crossword's name, symbol or difficulty.
-3. Press `Save`
+3. Press `Save`.
 
 - **Making/editing a crossword's words**
 
@@ -46,8 +51,8 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 
 - **Import crosswords from `JSON`**
 
-1. Press the button with the upward pointing arrow
-2. Find and select a valid `JSON` file that was exported through `crossword_puzzle`'s editor
+1. Press the button with the upward pointing arrow.
+2. Find and select a valid `JSON` file that was exported through `crossword_puzzle`'s editor.
 3. All the valid crossword entries will be imported. If there are any crosswords with an identical name and difficulty, they will not be imported and a message box will display the conflicting crosswords in question.
 
 ## Crossword Game
