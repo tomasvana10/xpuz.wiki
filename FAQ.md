@@ -4,7 +4,7 @@
 
 - **How long did it take to make `crossword_puzzle`?**
 
-  - Around 200-250 hours from January to May.
+  - Around 300-400 hours from January to June.
 
 - **Does `crossword_puzzle` work with languages that use right-to-left scripts such as Arabic?**
   
