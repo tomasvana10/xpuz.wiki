@@ -23,4 +23,4 @@
 
 - **How can I install `xpuz`?**
 
-  - Refer to the installation instructions in the README **[here](https://github.com/tomasvana10/xpuz?tab=readme-ov-file#installation)** or in the wiki **[here](https://github.com/tomasvana10/xpuz/wiki/Installation)**
+  - Refer to the installation instructions in the README [here](https://github.com/tomasvana10/xpuz?tab=readme-ov-file#installation) or in the wiki [here](https://github.com/tomasvana10/xpuz/wiki/Installation)
