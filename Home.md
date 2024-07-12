@@ -1,18 +1,18 @@
 <div align=center>
 
-  ![crossword_puzzle logo](https://github.com/tomasvana10/crossword_puzzle/assets/124552709/98f5fa62-6510-4801-bfe2-7f522a4e93dd)
+  ![xpuz logo](https://github.com/tomasvana10/xpuz/assets/124552709/98f5fa62-6510-4801-bfe2-7f522a4e93dd)
 
-  # Welcome to the crossword_puzzle wiki!
+  # Welcome to the xpuz wiki!
 
 </div>
 
-## What is crossword_puzzle?
+## What is xpuz?
 
-`crossword_puzzle` is a `CustomTkinter`/`Flask` based GUI application that allows you to learn various topics ranging from Science to Geography through the enjoyable experience of filling out a crossword, while also offering the ability to create your own crosswords. It has been built with the end-user experience in mind and features various inclusivity features that are discussed later in this thread.
+`xpuz` is a `CustomTkinter`/`Flask` based GUI application that allows you to learn various topics ranging from Science to Geography through the enjoyable experience of filling out a crossword, while also offering the ability to create your own crosswords. It has been built with the end-user experience in mind and features various inclusivity features that are discussed later in this thread.
 
-## Why crossword_puzzle?
+## Why xpuz?
 
-There are several features of `crossword_puzzle` that makes it an ideal software for learning:
+There are several features of `xpuz` that makes it an ideal software for learning:
 
 1. It covers a wide range of academic topics.
 2. It prioritises ergonomics above all else.
@@ -28,7 +28,7 @@ There are several features of `crossword_puzzle` that makes it an ideal software
     - Crossword difficulties
 
 ## Crossword categories
-`crossword_puzzle` comes with 4 main categories by default, each with their own topics (which often have multiple difficulties): 
+`xpuz` comes with 4 main categories by default, each with their own topics (which often have multiple difficulties): 
 - **Computer Science**
 
     - Booleans
