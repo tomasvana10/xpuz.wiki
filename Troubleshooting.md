@@ -9,11 +9,11 @@
 
 - **pip/python doesn't work when I type it into my terminal**
 
-  - Install python **[here](https://pip.pypa.io/en/stable/installation/)** and pip **[here](https://www.python.org/downloads/)**.
+  - Install python [here](https://pip.pypa.io/en/stable/installation/) and pip [here](https://www.python.org/downloads/).
 
 - **I opened the web app and the crossword did not appear.**
 
-  - You may have opened the web app without a browser open. Because of this, the browser will likely forget that it has to open a new tab with the crossword. Try pressing `Open` once more, or manually enter the address to the crossword game, which consists of a loopback address (it will most likely be `127.0.0.1`), and a port (for `crossword_puzzle`, this port defaults to `5000`). When these two are combined, the address will look something like `127.0.0.1:5000`. 
+  - You may have opened the web app without a browser open. Because of this, the browser will likely forget that it has to open a new tab with the crossword. Try pressing `Open` once more, or manually enter the address to the crossword game, which consists of a loopback address (it will most likely be `127.0.0.1`), and a port (for `xpuz`, this port defaults to `5000`). When these two are combined, the address will look something like `127.0.0.1:5000`. 
 
 ## Other issues
-- Any problems that aren't covered in this thread? Click **[here](https://github.com/tomasvana10/crossword_puzzle/discussions/14)** to discuss your problem on the `Discussion` page, or, submit a bug report to `Issues` by clicking **[here](https://github.com/tomasvana10/crossword_puzzle/issues)**
+- Any problems that aren't covered in this thread? Click [here](https://github.com/tomasvana10/xpuz/discussions/14) to discuss your problem on the `Discussion` page, or, submit a bug report to `Issues` by clicking [here](https://github.com/tomasvana10/xpuz/issues)
