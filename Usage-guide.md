@@ -1,5 +1,5 @@
 ## GUI
-Assuming you have opened the GUI with `crossword-ctk`, here is a general guide on how to operate it.
+Assuming you have opened the GUI with `xpuz-ctk`, here is a general guide on how to operate it.
 ### Home Screen
 - **Configuring global settings**
 
@@ -17,7 +17,7 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 2. Select a crossword by clicking on the box next to `Select`. You can scroll using your scroll wheel.
 3. Select a word count. The `Maximum` option is selected by default, but you can select the `Custom` option, click on the dropdown and select however many words you want to see in your crossword.
 4. Load the crossword by pressing `Create`.
-5. Once it is loaded, open the crossword in your browser by pressing `Play`. This may take a bit if your browser isn't open already. If you have issues, visit **[Troubleshooting](https://github.com/tomasvana10/crossword_puzzle/wiki/troubleshooting)**.
+5. Once it is loaded, open the crossword in your browser by pressing `Play`. This may take a bit if your browser isn't open already. If you have issues, visit [Troubleshooting](https://github.com/tomasvana10/xpuz/wiki/troubleshooting).
 
 - **Write a crossword to PDF**
 
@@ -52,7 +52,7 @@ Assuming you have opened the GUI with `crossword-ctk`, here is a general guide o
 - **Import crosswords from `JSON`**
 
 1. Press the button with the upward pointing arrow.
-2. Find and select a valid `JSON` file that was exported through `crossword_puzzle`'s editor.
+2. Find and select a valid `JSON` file that was exported through `xpuz`'s editor.
 3. All the valid crossword entries will be imported. If there are any crosswords with an identical name and difficulty, they will not be imported and a message box will display the conflicting crosswords in question.
 
 ## Crossword Game
