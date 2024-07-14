@@ -19,11 +19,16 @@ Assuming you have opened the GUI with `xpuz-ctk`, here is a general guide on how
 4. Load the crossword by pressing `Create`.
 5. Once it is loaded, open the crossword in your browser by pressing `Play`. This may take a bit if your browser isn't open already. If you have issues, visit [Troubleshooting](https://github.com/tomasvana10/xpuz/wiki/troubleshooting).
 
-- **Write a crossword to PDF**
+- **Changing crossword game view**
+1. Follow steps 1 to 4 for **Play a crossword** (above).
+2. Choose a view option from the `Game view` option menu.
+3. Press `Play`.
+
+- **Export a crossword (to `ipuz` or `PDF`)**
 
 1. Follow steps 1 to 4 for **Play a crossword** (above).
-2. Click `Write to PDF`.
-3. Choose a destination.
+2. Choose an export option from the `Export as` option menu.
+3. Press the download button on the right of the option menu and choose a destination to save your crossword.
 
 ### Crossword Editor
 - **Make a new crossword**
