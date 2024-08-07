@@ -1,3 +1,6 @@
+> [!WARNING]
+> This wiki is outdated. Please visit the [official documentation](https://xpuz.readthedocs.io) instead. Thank you.
+
 ## General troubleshooting
 - **The crossword game is too big or too small**
 
