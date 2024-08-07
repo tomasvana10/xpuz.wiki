@@ -1,4 +1,6 @@
-## Installation
+> [!WARNING]
+> This wiki is outdated. Please visit the [official documentation](https://xpuz.readthedocs.io) instead. Thank you.
+
 > [!IMPORTANT]
 > Installing `xpuz` requires Python3 and pip.
 > If you have Python3 installed without pip, click [here](https://pip.pypa.io/en/stable/installation/) to install it.<br><br>
