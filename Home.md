@@ -1,3 +1,6 @@
+> [!WARNING]
+> This wiki is outdated. Please visit the [official documentation](https://xpuz.readthedocs.io) instead. Thank you.
+
 <div align=center>
 
   ![xpuz logo](https://github.com/tomasvana10/xpuz/assets/124552709/98f5fa62-6510-4801-bfe2-7f522a4e93dd)
