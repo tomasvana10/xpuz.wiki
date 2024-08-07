@@ -1,3 +1,6 @@
+> [!WARNING]
+> This wiki is outdated. Please visit the [official documentation](https://xpuz.readthedocs.io) instead. Thank you.
+
 - **Will `xpuz` continue to be maintained?**
 
   - Necessary compatibility updates and bug fixes will be made to ensure `xpuz` can be used for the years to come. I am also willing to add feature requests posted in `Discussions` or `Issues`.
