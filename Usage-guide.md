@@ -1,3 +1,6 @@
+> [!WARNING]
+> This wiki is outdated. Please visit the [official documentation](https://xpuz.readthedocs.io) instead. Thank you.
+
 ## GUI
 Assuming you have opened the GUI with `xpuz-ctk`, here is a general guide on how to operate it.
 ### Home Screen
